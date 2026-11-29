@@ -1,11 +1,13 @@
 param(
-    [string]$GameDir = 'D:\SteamLibrary\steamapps\common\Super Fantasy Kingdom',
-    [string]$ProfileDir = (Join-Path $PSScriptRoot '../.analysis/profile'),
+    [string]$GameDir = $env:GameDir,
+    [string]$ProfileDir = $env:ProfileDir,
     [string]$CopiedSave = (Join-Path $PSScriptRoot '../.analysis/saves/1_human_game.data'),
     [string]$NightsOfTerrorDll
 )
 # Run in a fresh PowerShell 7 process. All game objects here are managed-only fixtures.
 $ErrorActionPreference = 'Stop'
+if (!$GameDir) { throw 'Set GameDir or pass -GameDir to select the Super Fantasy Kingdom installation.' }
+if (!$ProfileDir) { throw 'Set ProfileDir or pass -ProfileDir to select the BepInEx profile root.' }
 $core = (Resolve-Path (Join-Path $ProfileDir 'BepInEx/core')).Path
 $managed = Join-Path $GameDir 'Super Fantasy Kingdom_Data/Managed'
 foreach ($dll in 'UnityEngine.CoreModule','UnityEngine','Assembly-CSharp') {

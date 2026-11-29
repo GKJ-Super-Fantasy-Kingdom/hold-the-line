@@ -5,3 +5,8 @@ dist/
 .vs/
 *.user
 __pycache__/
+
+# Local development and generated files
+/.local/
+/.tmp/
+/.qa/

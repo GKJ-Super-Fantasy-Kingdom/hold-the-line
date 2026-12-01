@@ -27,6 +27,8 @@ Get the released mod from [Thunderstore](https://thunderstore.io/c/super-fantasy
 
 ## Compatibility
 
+This release was checked in the combined Human and Undead lineup on Super Fantasy Kingdom **0.8.071** (Steam build 27039786).
+
 - Tested on Super Fantasy Kingdom **0.8.070** with other [GKJ mods](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/).
 - With [Nights of Terror](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/NightsOfTerror/), the wager stays active through the midnight reinforcements and settles with the rest of the night.
 - With [Cursed Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/CursedRelics/), paid relic choices stay ordinary unless you enable `AllowPaidWager` in Cursed Relics. A change in the wall’s maximum health by itself leaves the wager intact.

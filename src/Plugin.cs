@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace HoldTheLine
 {
-    [BepInPlugin("gkj.holdtheline", "Hold the Line", "0.2.11")]
+    [BepInPlugin("gkj.holdtheline", "Hold the Line", "0.2.12")]
     public sealed class Plugin : BaseUnityPlugin
     {
         internal static Wager Current;
@@ -23,6 +23,15 @@ namespace HoldTheLine
 
         private void Awake()
         {
+            const string testedGameVersion = "0.8.071";
+            var runningGameVersion = UnityEngine.Application.version;
+            if (!System.Version.TryParse(runningGameVersion, out var gameVersion) ||
+                gameVersion > new System.Version(testedGameVersion))
+            {
+                Logger.LogWarning($"Super Fantasy Kingdom {runningGameVersion} is untested for this mod. " +
+                    $"Last tested on {testedGameVersion}. If you encounter an issue while playing with this mod, report it at https://github.com/GKJ-Super-Fantasy-Kingdom/hold-the-line/issues");
+            }
+
             patches = new Harmony("gkj.holdtheline");
             try { patches.PatchAll(typeof(Plugin).Assembly); }
             catch (Exception error)

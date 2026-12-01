@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.12 - 2026-12-01
+
+- Verify compatibility with Super Fantasy Kingdom 0.8.071.
+- Ask players to report an issue only if they encounter a problem while using the mod on an unverified build.
+
 ## 0.2.11
 
 - Review the selected wager card, stake and reward on the darkened battlefield before confirming. Back returns to the wager cards without spending coins.

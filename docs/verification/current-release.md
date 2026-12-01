@@ -1,20 +1,21 @@
 # Current release
 
-Package `HoldTheLine`. Source manifest version `0.2.11`.
+- Status — Local package verified.
+- Package — HoldTheLine 0.2.12
+- Game — Super Fantasy Kingdom 0.8.071
+- ZIP filename — HoldTheLine-0.2.12.zip
+- ZIP SHA-256 — 0d1bfb7756473cf28799815f74c512872fb1c99237867ff4d03321198e1ba8f8
+- DLL SHA-256 — 06802ad4e301a84def7ec564cbbb30184717526ca81fd4491cc0ad693ab9b4b4
+- Verified on — 2026-12-01
+- Evidence scope — Installed game checks, package verification and managed-code equivalence with the live-tested candidate.
 
 ## Build and package inputs
 
-- C# project and checks. [HoldTheLine.csproj](../../HoldTheLine.csproj) · [tests](../../tests)
-- Package manifest, icon, and recipe. [thunderstore/manifest.json](../../thunderstore/manifest.json) · [thunderstore/icon.png](../../thunderstore/icon.png) · [package.py](../../package.py)
-- Packaged README source. [thunderstore/README.md](../../thunderstore/README.md)
-- Approved screenshots. [docs/screenshots](../../docs/screenshots)
-- Working source license. [LICENSE](../../LICENSE)
-- Existing release and test receipts. [docs/store-listing-verification.md](../../docs/store-listing-verification.md)
+- [Build project](../../HoldTheLine.csproj), [package recipe](../../package.py), [manifest](../../thunderstore/manifest.json), [player guide](../../thunderstore/README.md), and [icon](../../thunderstore/icon.png).
+- Source revision 3a1cb0aed653562e863be929a950382c1823f6f2. The package was built from an isolated clean revision against Steam build 27039786 and the BepInEx 5 loader.
 
-## Release record
+## Verification
 
-- Verified public version `0.2.11` in Super Fantasy Kingdom → Mods. [Thunderstore listing](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/HoldTheLine/)
-- Source tag `v0.2.11` at `6432ec52b05d9387ca697e8cf637b4d5a82349df`. [GitHub tag](https://github.com/GKJ-Super-Fantasy-Kingdom/hold-the-line/tree/v0.2.11)
-- Exact public ZIP SHA-256 `f905eaaeae78bd692bf7ee5e5974d052859246584532aa7d55ec9540cef415d2`.
-- Packaged DLL SHA-256 `f364803dbb958a9208811ff13248e343176589ed7e74da70a676d4f06517c181`.
-- The packager uses the dedicated Thunderstore README for the release Details. Update it with approved changes before the next upload.
+- Checked manifest, plugin name and version, archive member inventory, icon, README and license bytes.
+- Compared the release DLL with the candidate. Managed signatures, method bodies, exception handlers, dependency references, and embedded resources matched after allowing for version metadata.
+- The prior-version DLL loaded in the combined Human and Undead gameplay and Continue checks.
